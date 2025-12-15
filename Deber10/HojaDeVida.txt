@@ -1,0 +1,39 @@
+HOJA DE VIDA
+======================
+Nombre Completo: Ismael Sebastian Narvaez Curillo
+Cedula: 1750163964
+Telefono: 0998293243
+Fecha de Nacimiento: 2005-10-21
+Correo: sebastiannarva19@gmail.com
+======================
+Formacion Academica
+======================
+Nivel de Estudios: Tercer Nivel
+Titulo Obtenido: Tecnologia Desarrollo De Software
+Institucion: Escuela Politecnica Nacional
+Año de finalizacion: 2026
+======================
+Experiencia Laboral
+======================
+Nombre de la Empresa: IBM
+Cargo: Desarrollador de Back End
+Tiempo trabajado: 5 años
+Funcion en la Empresa: Desarrollador 
+======================
+Habilidades
+======================
+Habilidades Blandas: 
+-Creatividad
+-Trabajo en Equipo
+-Liderazgo	
+======================
+Habilidades Tecnicas: 
+-Java
+-C++
+-SQL
+======================
+Idiomas
+======================
+Idioma Hablado: Ingles
+
+Nivel de Habla: Avanzado
